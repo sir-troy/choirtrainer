@@ -4,6 +4,13 @@ window.USEFUL_VERSION_LOG = {
   "app": "Choir Voice Trainer",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-29",
+      "notes": [
+        "Certificates: Powered by line and a faint logo, music notes in every corner now face the right way, ribbon stays inside the border"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [
